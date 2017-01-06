@@ -1,7 +1,7 @@
 Introduction
 ==========
 
-Seahub is the web frontend for Seafile.
+Seahub c'est la partie frontEnd de seafile.
 
 Preparation
 ==========
