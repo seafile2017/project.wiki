@@ -72,7 +72,9 @@ Lancer les deux commandes dans deux terminaux différents :
     ccnet-server -c conf -f -
 
 
-seaf-server :
+seaf-server:
+
+
     cd ~/dev/project/seafile-server/tests
     mkdir seafile-data
     touch seafile-data/seafile.conf
