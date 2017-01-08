@@ -17,9 +17,9 @@ https://github.com/seafile2017/project
 
 Matériel utilisé pour le développement : 
 ==============================
-* Mac OSx Sierra Version 10.12.2
 * Machine virtuel avec Ubuntu.
 * Sublime Text.
+* python & framework Django
 
 INSTALLATION Seafile serveur.
 ===========================
@@ -56,7 +56,7 @@ Clonage de projet.
 Créer un dossier ‘dev’ dans votre Ubuntu. (mkdir dev ).
 Se positionner dans /dev et lancer la commande :
 
- ‘git clone https://github.com/seafile2017/project.
+    git clone https://github.com/seafile2017/project
 
 Cette commande permet de récupérer le projet dont vous aurez besoin pour se lancer dans le développement. (Replace les trois download de la documentation officiel)
 
