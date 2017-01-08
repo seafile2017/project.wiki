@@ -43,11 +43,11 @@ Installation de libevhtp de la source
 
 
     cd ~/Downloads/ 
-wget https://github.com/haiwen/libevhtp.git 
-cd libevhtp/ cmake -DEVHTP_DISABLE_SSL=ON -DEVHTP_BUILD_SHARED=OFF . 
-make 
-sudo make install 
-sudo ldconfig
+    wget https://github.com/haiwen/libevhtp.git 
+    cd libevhtp/ cmake -DEVHTP_DISABLE_SSL=ON -DEVHTP_BUILD_SHARED=OFF . 
+    make 
+    sudo make install 
+    sudo ldconfig
 
 
 Clonage de projet.
