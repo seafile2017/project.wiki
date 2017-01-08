@@ -80,7 +80,8 @@ NB :  une erreur de type peut s’affiche :
 
     /usr/local/include/evhtp.h:11:23: fatal error: onigposix.h: No such file or directory compilation terminated.
  
-Il suffit de lancer la commande suivante : 
+Il suffit de lancer la commande suivante :
+ 
     sudo apt install libonig-dev
 
 Une fois c’est fait retourne à exécuter la dernière ligne de seaf-server.
@@ -90,11 +91,12 @@ Démarrage de Seahub
 
 Seahub est l’interface web de Seafile.
 
-Lance les commandes suivantes :
+Lance les commandes suivantes:
 
-   cd ~/dev/seahub/
+    cd ~/dev/seahub/
+    gedit setenv.sh
 
-   gedit setenv.sh
+
  Coller les lignes suivantes et enregistrer le ficher pour définir les liens des fichiers de conguration.
 NB :  les chemins a modifier si l’arborescence n’est pas la même.
 
