@@ -53,7 +53,9 @@ Installation de libevhtp de la source
 Clonage de projet.
 ==============
 
-Créer un dossier ‘dev’ dans votre Ubuntu. (mkdir dev ).
+Créer un dossier ‘dev’ dans votre Ubuntu. 
+    mkdir dev
+
 Se positionner dans /dev et lancer la commande :
 
     git clone https://github.com/seafile2017/project
@@ -104,7 +106,8 @@ NB :  les chemins a modifier si l’arborescence n’est pas la même.
     export SEAFILE_CONF_DIR=~/dev/project/seafile-server/tests/conf/seafile-data
     export PYTHONPATH=/usr/local/lib/python2.7/dist-packages:thirdpart:\$PYTHONPATH
 
-Apres 
+Après
+ 
     sudo chmod u+x setenv.sh
 
 Installation des éléments requises :
@@ -118,11 +121,13 @@ Création de la base de données a l’administrateur :
 Créer votre user et mot de passe.
 
 Par défaut un user existe déjà. (à remplacer )
+
     . setenv.sh
     python manage.py migrate
     python tools/seahub-admin.py # create admin account
 
-Lance de seahub
+Lance de seahub:
+===============
  Se positionner dans le répertoire seahub et lancer la commande suivante.
 
     python manage.py runserver 0.0.0.0:8000
