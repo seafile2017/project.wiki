@@ -11,7 +11,7 @@ Cette section vous permettra de gagner de temps pour les prochains développemen
 
 INSTALLATION SEAFILE SERVEUR.
 
-Pour faciliter la tâche de la prise de projet Seafile nous avons procéder à créer un nouveau Repository de projet pour ne pas avoir se noyer dans l'ensemble des différentes parties qui composent le projets.
+Pour faciliter la tâche de la prise de projet Seafile nous avons procéder à créer un nouveau Repository de projet pour ne pas se noyer dans l'ensemble des différentes parties qui composent le projet.
 
 https://github.com/seafile2017/project
 
