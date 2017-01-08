@@ -95,7 +95,7 @@ Lance les commandes suivantes :
 cd ~/dev/seahub/
 
 gedit setenv.sh
- Coller les lignes suivantes et enregistrer le ficher.
+ Coller les lignes suivantes et enregistrer le ficher pour définir les liens des fichiers de conguration.
 NB :  les chemins a modifier si l’arborescence n’est pas la même.
 
 export CCNET_CONF_DIR=~/dev/project/seafile-server/tests/conf
