@@ -17,9 +17,9 @@ https://github.com/seafile2017/project
 
 Matériel utilisé pour le développement : 
 ==============================
-Mac OSx Sierra Version 10.12.2
-Machine vertuel avec Ubuntu.
-Sublime Text.
+* Mac OSx Sierra Version 10.12.2
+* Machine vertuel avec Ubuntu.
+* Sublime Text.
 
 INSTALLATION Seafile serveur.
 ===========================
