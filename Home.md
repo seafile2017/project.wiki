@@ -54,6 +54,7 @@ Clonage de projet.
 ==============
 
 Créer un dossier ‘dev’ dans votre Ubuntu. 
+
     mkdir dev
 
 Se positionner dans /dev et lancer la commande :
