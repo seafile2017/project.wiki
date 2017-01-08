@@ -65,23 +65,23 @@ Démarrage de ccnet-server et seaf-server.
 
 Lancer les deux commandes dans deux terminaux différents :
 
-ccnet-server :
-cd ~/dev/project/seafile-server/tests
-ccnet-server -c conf -f -
+    ccnet-server :
+    cd ~/dev/project/seafile-server/tests
+    ccnet-server -c conf -f -
 
 
 seaf-server :
-cd ~/dev/project/seafile-server/tests
-mkdir seafile-data
-touch seafile-data/seafile.conf
-seaf-server -c conf -d conf/seafile-data -f -l -
+    cd ~/dev/project/seafile-server/tests
+    mkdir seafile-data
+    touch seafile-data/seafile.conf
+    seaf-server -c conf -d conf/seafile-data -f -l -
 
 NB :  une erreur de type peut s’affiche :
 
-/usr/local/include/evhtp.h:11:23: fatal error: onigposix.h: No such file or directory compilation terminated.
+    /usr/local/include/evhtp.h:11:23: fatal error: onigposix.h: No such file or directory compilation terminated.
  
 Il suffit de lancer la commande suivante : 
-sudo apt install libonig-dev
+    sudo apt install libonig-dev
 
 Une fois c’est fait retourne à exécuter la dernière ligne de seaf-server.
 
@@ -92,38 +92,38 @@ Seahub est l’interface web de Seafile.
 
 Lance les commandes suivantes :
 
-cd ~/dev/seahub/
+   cd ~/dev/seahub/
 
-gedit setenv.sh
+   gedit setenv.sh
  Coller les lignes suivantes et enregistrer le ficher pour définir les liens des fichiers de conguration.
 NB :  les chemins a modifier si l’arborescence n’est pas la même.
 
-export CCNET_CONF_DIR=~/dev/project/seafile-server/tests/conf
-export SEAFILE_CONF_DIR=~/dev/project/seafile-server/tests/conf/seafile-data
-export PYTHONPATH=/usr/local/lib/python2.7/dist-packages:thirdpart:\$PYTHONPATH
+    export CCNET_CONF_DIR=~/dev/project/seafile-server/tests/conf
+    export SEAFILE_CONF_DIR=~/dev/project/seafile-server/tests/conf/seafile-data
+    export PYTHONPATH=/usr/local/lib/python2.7/dist-packages:thirdpart:\$PYTHONPATH
 
 Apres 
-sudo chmod u+x setenv.sh
+    sudo chmod u+x setenv.sh
 
 Installation des éléments requises :
 ====================================
 
-. setenv.sh
-cd ~/dev/seahub/
-sudo pip install -r requirements.txt
+    . setenv.sh
+    cd ~/dev/seahub/
+    sudo pip install -r requirements.txt
 
 Création de la base de données a l’administrateur :
 Créer votre user et mot de passe.
 
 Par défaut un user existe déjà. (à remplacer )
-. setenv.sh
-python manage.py migrate
-python tools/seahub-admin.py # create admin account
+    . setenv.sh
+    python manage.py migrate
+    python tools/seahub-admin.py # create admin account
 
 Lance de seahub
  Se positionner dans le répertoire seahub et lancer la commande suivante.
 
-python manage.py runserver 0.0.0.0:8000
+    python manage.py runserver 0.0.0.0:8000
 
 
 et à vous de jouer en accédant au http://127.0.0.1:8000.
