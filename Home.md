@@ -3,9 +3,9 @@ Introduction
 
 Dans le cadre de notre M2 Miage, nous avons été amené à travailler sur le projet Seafile afin d'ajouter quelques fonctionnalités qui ne sont pas disponible dans la version libre.
 
-la prise en main d'un projet tel que Seafile pour apporter des modifications est assez complexe à savoir que le projet est développé avec Python (Django) langage qu'on ne maîtrise pas..
+La prise en main d'un projet tel que Seafile pour apporter des modifications est assez complexe à savoir que le projet est développé avec Python (Django) langage qu'on ne maîtrise pas..
 
-la partie la plus complexe pour nous, consiste à démarrer le projet Seafile serveur dans une machine Linux pour pouvoir procéder aux changements.
+La partie la plus complexe pour nous, consiste à démarrer le projet Seafile serveur dans une machine Linux pour pouvoir procéder aux changements.
 
 Cette section vous permettra de gagner de temps pour les prochains développements.
 
