@@ -126,7 +126,7 @@ Par défaut un user existe déjà. (à remplacer )
     python manage.py migrate
     python tools/seahub-admin.py # create admin account
 
-Lance de seahub:
+Lance seahub:
 ===============
  Se positionner dans le répertoire seahub et lancer la commande suivante.
 
