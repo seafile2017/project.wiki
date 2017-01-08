@@ -5,11 +5,129 @@ Dans le cadre de notre M2 Miage, nous avons été amené à travailler sur le pr
 
 la prise en main d'un projet tel que Seafile pour apporter des modifications est assez complexe à savoir que le projet est développé avec Python langage qu'on ne maitrise pas.
 
-la partie la plus complexe pour nous, consiste à démarrer le projets Seafile serveur dans une machine Linux pour pouvoir proceder aux changements.
+la partie la plus complexe pour nous, consiste à démarrer le projets Seafile serveur dans une machine Linux pour pouvoir procéder aux changements.
 
-Cette section vous permettra de gagner de temps pour les prochaines développements.
+Cette section vous permettra de gagner de temps pour les prochains développements.
 
 INSTALLATION SEAFILE SERVEUR.
 
-Pour faciliter la tache de la prise de projet Seafile nous avons procéder a créer un nouveau repository de projet pour ne pas avoir se noyer dans l'ensemble des differentes parties qui compose le projets
+Pour faciliter la tâche de la prise de projet Seafile nous avons procéder à créer un nouveau repository de projet pour ne pas avoir se noyer dans l'ensemble des différentes parties qui composent le projets.
+
+https://github.com/seafile2017/project
+
+Matériel utilisé pour le développement : 
+==============================
+Mac OSx Sierra Version 10.12.2
+Machine vertuel avec Ubuntu.
+Sublime Text.
+
+INSTALLATION Seafile serveur.
+===========================
+
+Cette procédure d’installation est faite en basant sur l’installation officielle 
+
+https://manual.seafile.com/develop/env.html.
+
+Installation des packages nécessaire :
+===========================
+
+Lancer dans le terminal la commande suivant :
+
+sudo apt install ssh libevent-dev libcurl4-openssl-dev libglib2.0-dev uuid-dev intltool libsqlite3-dev libmysqlclient-dev libarchive-dev libtool libjansson-dev valac libfuse-dev python-dateutil cmake re2c flex sqlite3 python-pip python-simplejson git libssl-dev libldap2-dev
+
+
+
+
+Installation de libevhtp de la source
+===========================
+
+
+cd ~/Downloads/ 
+wget https://github.com/haiwen/libevhtp.git 
+cd libevhtp/ cmake -DEVHTP_DISABLE_SSL=ON -DEVHTP_BUILD_SHARED=OFF . 
+make 
+sudo make install 
+sudo ldconfig
+
+
+Clonage de projet.
+==============
+
+Créer un dossier ‘dev’ dans votre Ubuntu. (mkdir dev ).
+Se positionner dans /dev et lancer la commande :
+
+ ‘git clone https://github.com/seafile2017/project.
+
+Cette commande permet de récupérer le projet dont vous aurez besoin pour se lancer dans le développement. (Replace les trois download de la documentation officiel)
+
+Démarrage de ccnet-server et seaf-server.
+===============================
+
+Lancer les deux commandes dans deux terminaux différents :
+
+ccnet-server :
+cd ~/dev/project/seafile-server/tests
+ccnet-server -c conf -f -
+
+
+seaf-server :
+cd ~/dev/project/seafile-server/tests
+mkdir seafile-data
+touch seafile-data/seafile.conf
+seaf-server -c conf -d conf/seafile-data -f -l -
+
+NB :  une erreur de type peut s’affiche :
+
+/usr/local/include/evhtp.h:11:23: fatal error: onigposix.h: No such file or directory compilation terminated.
+ 
+Il suffit de lancer la commande suivante : 
+sudo apt install libonig-dev
+
+Une fois c’est fait retourne à exécuter la dernière ligne de seaf-server.
+
+Démarrage de Seahub 
+=================
+
+Seahub est l’interface web de Seafile.
+
+Lance les commandes suivantes :
+
+cd ~/dev/seahub/
+
+gedit setenv.sh
+ Coller les lignes suivantes et enregistrer le ficher.
+NB :  les chemins a modifier si l’arborescence n’est pas la même.
+
+export CCNET_CONF_DIR=~/dev/project/seafile-server/tests/conf
+export SEAFILE_CONF_DIR=~/dev/project/seafile-server/tests/conf/seafile-data
+export PYTHONPATH=/usr/local/lib/python2.7/dist-packages:thirdpart:\$PYTHONPATH
+
+Apres 
+sudo chmod u+x setenv.sh
+
+Installation des éléments requises :
+====================================
+
+. setenv.sh
+cd ~/dev/seahub/
+sudo pip install -r requirements.txt
+
+Création de la base de données a l’administrateur :
+Créer votre user et mot de passe.
+
+Par défaut un user existe déjà. (à remplacer )
+. setenv.sh
+python manage.py migrate
+python tools/seahub-admin.py # create admin account
+
+Lance de seahub
+ Se positionner dans le répertoire seahub et lancer la commande suivante.
+
+python manage.py runserver 0.0.0.0:8000
+
+
+et à vous de jouer en accédant au http://127.0.0.1:8000.
+
+
+
 
