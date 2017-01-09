@@ -10,8 +10,7 @@ Création de groupe
 ==================
 
 
-bla bla bla 
-
+A éditer par Zahir
 
 Type MIME 
 =========
