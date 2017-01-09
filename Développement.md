@@ -28,7 +28,7 @@ email@email.com,123456
 
 Création des groupes
 ==================
- La fonction de l'import des groupes permet de créer des groupe s'il n'existe pas en leurs affectant une liste de membres de la plateforme SeaFile.
+ La fonction de l'import des groupes permet de créer de nouveaux groupes en leurs affectant une liste d'utilisateurs de la plateforme SeaFile.
  l'import peut être fait en utilisant un fichier Json ou CSV qui doit respecter une structure bien défini.
 ### Structure du fichier Json pour créer des groupes: 
  {"groups":[{
@@ -39,6 +39,14 @@ Création des groupes
 ### Structure du fichier CSV
 NomDuGroup,emailUser1,emailUser2,emailUser3,....
 
+Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres sera fait en important un fichier CSV qui contient la liste des membres.
+
+### -Structure du fichier Json pour importer les membres:
+
+{"members": [
+            {"email": "emailUser1"}, 
+            {"email": "emailUser2"}
+            ]}
 
 Type MIME 
 =========
