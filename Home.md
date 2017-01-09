@@ -67,8 +67,8 @@ Démarrage de ccnet-server et seaf-server.
 ===============================
 
 Lancer les deux commandes dans deux terminaux différents :
+ccnet-server :
 
-    ccnet-server :
     cd ~/dev/project/seafile-server/tests
     ccnet-server -c conf -f -
 
