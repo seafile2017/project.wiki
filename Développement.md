@@ -10,7 +10,7 @@ Dans le cadre de ce projet, les fonctionnalités demandées sont:
 Import des utilisateurs
 ==================
 la fonction import utilisateurs permet d'importer à partir d'un fichier Json ou CSV ayant une structure bien défini:
- ### - Structure du fichier CSV pour importer les utilisateurs: 
+ ### - Structure du fichier CSV pour importer des utilisateurs: 
 
  email,motDePasse
 
@@ -41,7 +41,7 @@ NomDuGroup,emailUser1,emailUser2,emailUser3,....
 
 Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres sera fait en important un fichier CSV qui contient la liste des membres.
 
-### -Structure du fichier Json pour importer les membres:
+### -Structure du fichier Json pour importer des membres dans le groupe selectioné:
 
 {"members": [
             {"email": "emailUser1"}, 
