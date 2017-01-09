@@ -23,7 +23,6 @@ email@email.com,123456
 Création de groupes
 ==================
 La fonction de l'import des groupes permet d'importer 
-  solar@gmail.com,azerty
  {"groups":[{
              "nom": "NomDuGroup",
              "users": [{"email": "email@email.com"}]}
