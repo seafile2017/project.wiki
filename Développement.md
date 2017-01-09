@@ -53,12 +53,18 @@ NomDuGroup,emailUser1,emailUser2,emailUser3,....
 
 Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres sera fait en important un fichier CSV qui contient la liste des membres.
 
-### -Structure du fichier Json pour importer des membres dans le groupe selectioné:
+### -Structure du fichier Json pour importer des membres dans un groupe sélectionné:
 
-{"members": [
+ {"members": [
             {"email": "emailUser1"}, 
             {"email": "emailUser2"}
             ]}
+-Structure du fichier CSV  
+
+emailUser1  
+emailUser2  
+emailUser3
+ 
 
 Type MIME 
 =========
