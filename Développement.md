@@ -11,9 +11,9 @@ Import des utilisateurs
 ==================
 la fonction import utilisateurs permet d'importer à partir d'un fichier Json ou CSV ayant une structure bien défini:  
 
- ### - Structure du fichier CSV pour importer des utilisateurs: 
+###  - Structure du fichier CSV pour importer des utilisateurs: 
 
- email,motDePasse
+ email,motDePasse  
 
 **Exemple**
 
@@ -28,17 +28,25 @@ email@email.com,123456
 
 **Example**
 
- {"email": "email@email.com", "password": 123456}
+ {  
+  "email": "email@email.com",  
+  "password": 123456  
+ }
 
 Création des groupes
 ==================
+   
  La fonction de l'import des groupes permet de créer de nouveaux groupes en leurs affectant une liste d'utilisateurs de la plateforme SeaFile.
- l'import peut être fait en utilisant un fichier Json ou CSV qui doit respecter une structure bien défini.
+ l'import peut être fait en utilisant un fichier Json ou CSV qui doit respecter une structure bien défini.  
+
 ### Structure du fichier Json pour créer des groupes: 
- {"groups":[{
-             "nom": "NomDuGroup",
-             "users": [{"email": "email@email.com"}]}
-             ]}
+ {"groups":[{  
+             "nom": "NomDuGroup",  
+             "users": [{  
+                         "email": "email@email.com"  
+                       }]  
+             }
+            ]}
 
 ### Structure du fichier CSV
 NomDuGroup,emailUser1,emailUser2,emailUser3,....
