@@ -55,7 +55,7 @@ Création des groupes
     NomDuGroup2,emailUser1,emailUser2,emailUser3,....  
     NomDuGroup3,emailUser1,emailUser2,emailUser3,....
 
-Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres sera fait en important un fichier CSV qui contient la liste des membres.
+Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres sera fait en important un fichier CSV/JSON qui contient la liste des membres.
 
 ### -Structure du fichier Json pour importer des membres dans un groupe sélectionné:
 
