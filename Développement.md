@@ -42,24 +42,24 @@ Création des groupes
  l'import peut être fait en utilisant un fichier Json ou CSV qui doit respecter une structure bien défini.  
 
 ### - Structure du fichier Json pour créer des groupes: 
- {"groups":[{  
-             "nom": "NomDuGroup",  
-             "users": [{  
-                         "email": "email@email.com"  
-                       }]  
-             }
-            ]}
+    {"groups":[{  
+    "nom": "NomDuGroup",  
+    "users": [{  
+    "email": "email@email.com"  
+    }]  
+    }
+    ]}
 
 ### - Structure du fichier CSV:
-NomDuGroup1,emailUser1,emailUser2,emailUser3,....  
-NomDuGroup2,emailUser1,emailUser2,emailUser3,....  
-NomDuGroup3,emailUser1,emailUser2,emailUser3,....
+    NomDuGroup1,emailUser1,emailUser2,emailUser3,....  
+    NomDuGroup2,emailUser1,emailUser2,emailUser3,....  
+    NomDuGroup3,emailUser1,emailUser2,emailUser3,....
 
 Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres sera fait en important un fichier CSV qui contient la liste des membres.
 
 ### -Structure du fichier Json pour importer des membres dans un groupe sélectionné:
 
- {"members": [
+    {"members": [
             {"email": "emailUser1"}, 
             {"email": "emailUser2"}
             ]}
