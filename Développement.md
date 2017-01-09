@@ -3,14 +3,35 @@ Les développements demandées.
 
 Dans le cadre de ce projet, les fonctionnalités demandées sont:
 
-* Proposer une méthode de création de groupe à partir des sources externes : JSON, XLS,CSV.
-* Implémenter la gestion des types MIME dans seafile.
+* Proposer une méthode de création de utilisateur à partir des sources externes : JSON, CSV.
+* Proposer une méthode de création de groupe à partir des sources externes : JSON, CSV.
+* Implémenter la gestion des types MIME dans seafile. 
 
-Création de groupe
+Ajout utilisateurs
 ==================
+la fonction import utilisateurs permet d'importer à partir d'un fichier Json ou CSV ayant une structure bien définit:
+ -###  Structure du fichier CSV pour importer les utilisateurs: 
+ email,motDePasse
+ email,motDePasse
+**Exemple**
+email@email.com,123456
+###  - Structure du fichier Json:
+{"email":"userEmail" ,"password": motDepasse}
+**Example**
+ {"email": "email@email.com", "password": 123456}
 
+Création de groupes
+==================
+La fonction de l'import des groupes permet d'importer 
+  solar@gmail.com,azerty
+ {"groups":[{
+             "nom": "NomDuGroup",
+             "users": [{"email": "email@email.com"}]}
+             ]}
 
-A éditer par Zahir
+la création des groupes fonctionne avec l'importation de plusieurs types de fichiers:
+CSV file:
+ 
 
 Type MIME 
 =========
