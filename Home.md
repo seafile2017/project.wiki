@@ -66,7 +66,8 @@ Cette commande permet de récupérer le projet dont vous aurez besoin pour se la
 Démarrage de ccnet-server et seaf-server.
 ===============================
 
-Lancer les deux commandes dans deux terminaux différents :
+Lancer les deux commandes dans deux terminaux différents:
+
 ccnet-server :
 
     cd ~/dev/project/seafile-server/tests
