@@ -13,27 +13,27 @@ la fonction import utilisateurs permet d'importer à partir d'un fichier Json ou
 
 ###  - Structure du fichier CSV pour importer des utilisateurs: 
 
- emailUser1,motDePasse  
- emailUser2,motDePasse  
- emailUser3,motDePasse  
+    emailUser1,motDePasse  
+    emailUser2,motDePasse  
+    emailUser3,motDePasse  
 
 **Exemple**
 
-email@email.com,123456
+    email@email.com,123456
 
 ###  - Structure du fichier Json:
 
-  {  
-   "email":"userEmail",  
-   "password": motDepasse  
-  }
+    {  
+    "email":"userEmail",  
+    "password": motDepasse  
+    }
 
 **Exemple**
 
- {  
-  "email": "email@email.com",  
-  "password": 123456  
- }
+    {  
+    "email": "email@email.com",  
+    "password": 123456  
+    }
 
 Création des groupes
 ==================
