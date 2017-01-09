@@ -5,7 +5,7 @@ Dans le cadre de ce projet, les fonctionnalités demandées sont:
 
 * Proposer une méthode de création de utilisateur à partir des sources externes : JSON, CSV.  
 * Proposer une méthode de création de groupe à partir des sources externes : JSON, CSV.  
-* Implémenter la gestion des types MIME dans seafile. 
+* Implémenter la gestion des types MIME dans Seafile. 
 
 Import des utilisateurs
 ==================
@@ -28,7 +28,7 @@ email@email.com,123456
    "password": motDepasse  
   }
 
-**Example**
+**Exemple**
 
  {  
   "email": "email@email.com",  
