@@ -13,7 +13,9 @@ la fonction import utilisateurs permet d'importer à partir d'un fichier Json ou
 
 ###  - Structure du fichier CSV pour importer des utilisateurs: 
 
- email,motDePasse  
+ emailUser1,motDePasse  
+ emailUser2,motDePasse  
+ emailUser3,motDePasse  
 
 **Exemple**
 
@@ -49,7 +51,9 @@ Création des groupes
             ]}
 
 ### - Structure du fichier CSV:
-NomDuGroup,emailUser1,emailUser2,emailUser3,....
+NomDuGroup1,emailUser1,emailUser2,emailUser3,....  
+NomDuGroup2,emailUser1,emailUser2,emailUser3,....  
+NomDuGroup3,emailUser1,emailUser2,emailUser3,....
 
 Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres sera fait en important un fichier CSV qui contient la liste des membres.
 
