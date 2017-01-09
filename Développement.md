@@ -10,7 +10,7 @@ Dans le cadre de ce projet, les fonctionnalités demandées sont:
 Import des utilisateurs
 ==================
 la fonction import utilisateurs permet d'importer à partir d'un fichier Json ou CSV ayant une structure bien défini:
- -###  Structure du fichier CSV pour importer les utilisateurs: 
+ ### - Structure du fichier CSV pour importer les utilisateurs: 
 
  email,motDePasse
  email,motDePasse
