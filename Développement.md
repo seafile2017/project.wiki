@@ -65,9 +65,9 @@ Dans le cas ou le groupe existe déjà dans la plateforme l'import des membres s
             ]}
 ### -Structure du fichier CSV:  
 
-emailUser1  
-emailUser2  
-emailUser3
+    emailUser1  
+    emailUser2  
+    emailUser3
  
 
 Type MIME 
