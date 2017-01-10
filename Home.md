@@ -21,14 +21,6 @@ Outils utilisés pour le développement :
 * Sublime Text.
 * python & framework Django
 
-
-EXPLICATIONS
-============
-
-
-
-
-
 INSTALLATION Seafile serveur.
 ===========================
 
@@ -149,6 +141,13 @@ Lance seahub:
 
 et à vous de jouer en accédant au http://127.0.0.1:8000.
 
+ARCHITECTURE SEAFILE
+===================
+
+Pour comprendre l'architecture (composants) de Seafile server merci de rendre vers le site officiel:
+
+     https://manual.seafile.com/overview/components.html
+ 
 
 
 
