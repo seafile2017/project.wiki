@@ -23,17 +23,17 @@ la fonction import utilisateurs permet d'importer à partir d'un fichier Json ou
 
 ###  - Structure du fichier Json:
 
-    {  
+    {users : [{  
     "email":"userEmail",  
     "password": motDepasse  
-    }
+    }]}
 
 **Exemple**
 
-    {  
+    {users : [{  
     "email": "email@email.com",  
     "password": 123456  
-    }
+    }]}
 
 Création des groupes
 ==================
