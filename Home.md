@@ -16,10 +16,18 @@ Pour faciliter la tâche de la prise de projet Seafile nous avons procéder à c
 https://github.com/seafile2017/project
 
 Outils utilisés pour le développement : 
-==============================
+=======================================
 * Machine virtuel avec Ubuntu.
 * Sublime Text.
 * python & framework Django
+
+
+EXPLICATIONS
+============
+
+
+
+
 
 INSTALLATION Seafile serveur.
 ===========================
