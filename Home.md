@@ -1,7 +1,7 @@
 Introduction
 ==========
 
-Dans le cadre de notre M2 Miage, nous avons été amené à travailler sur le projet Seafile afin d'ajouter quelques fonctionnalités qui ne sont pas disponible dans la version libre.
+Dans le cadre de notre M2 Miage EVRY 2017, nous avons été amené à travailler sur le projet Seafile afin d'ajouter quelques fonctionnalités qui ne sont pas disponible dans la version libre.
 
 La prise en main d'un projet tel que Seafile pour apporter des modifications est assez complexe à savoir que le projet est développé avec Python (Django) langage qu'on ne maîtrise pas...
 
@@ -18,8 +18,11 @@ Seafile est une solution de synchronisation et de partage de fichiers bâtie sur
 * une interface web, SeaHub (sous licence Apache);
 * un client de synchronisation.
 
+Fonctionnement:
 
-Le projet utilise un modèle inspiré de Git pour la gestion de fichiers, avec certaines adaptations, permettant par exemple de gérer de façon plus performante les gros fichiers.
+Seafile vous permet de synchroniser n'importe quel dossier de votre ordinateur avec le serveur distant. Pour ce logiciel, un dossier synchronisé est appelé une bibliothèque. Le fonctionnement ensuite est très facile, à chaque fois que vous ajoutez, supprimez ou modifiez un fichier dans une bibliothèque, il sera automatiquement synchronisé avec le serveur. Ainsi, la dernière version de se document apparaît dans les ordinateurs de chacun de vos collaborateurs avec qui vous avez partagé la bibliothèque.
+
+![](http://wiki.kogite.fr/index.php/Fichier:Fonctionnement_seafile.png)
 
 Deux éditions de Seafile sont disponibles :
 
