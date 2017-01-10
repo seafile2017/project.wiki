@@ -3,15 +3,35 @@ Introduction
 
 Dans le cadre de notre M2 Miage, nous avons été amené à travailler sur le projet Seafile afin d'ajouter quelques fonctionnalités qui ne sont pas disponible dans la version libre.
 
-La prise en main d'un projet tel que Seafile pour apporter des modifications est assez complexe à savoir que le projet est développé avec Python (Django) langage qu'on ne maîtrise pas..
+La prise en main d'un projet tel que Seafile pour apporter des modifications est assez complexe à savoir que le projet est développé avec Python (Django) langage qu'on ne maîtrise pas...
 
 La partie la plus complexe pour nous, consiste à démarrer le projet Seafile serveur dans une machine Linux pour pouvoir procéder aux changements.
 
 Cette section vous permettra de gagner de temps pour les prochains développements.
 
-INSTALLATION SEAFILE SERVEUR.
+Définition de Seafile :
+======================
 
-Pour faciliter la tâche de la prise de projet Seafile nous avons procéder à créer un nouveau Repository de projet pour ne pas se noyer dans l'ensemble des différentes parties qui composent le projet.
+Seafile est une solution de synchronisation et de partage de fichiers bâtie sur trois composants :
+
+* un serveur, Seafile (sous licence GPLv3) ;
+* une interface web, SeaHub (sous licence Apache);
+* un client de synchronisation.
+
+
+Le projet utilise un modèle inspiré de Git pour la gestion de fichiers, avec certaines adaptations, permettant par exemple de gérer de façon plus performante les gros fichiers.
+
+Deux éditions de Seafile sont disponibles :
+
+* une édition communautaire, sous licence libre, qui est l'objet de cette dépêche ;
+* une édition entreprise, payante, qui rajoute principalement la recherche plein texte, la visualisation des documents Microsoft Office et la prise en charge de la clusterisation.
+
+
+INSTALLATION SEAFILE SERVEUR.
+============================
+Pour faciliter la tâche de la prise en main du projet Seafile nous avons procéder à créer un nouveau Repository de projet pour ne pas se noyer dans l'ensemble des différentes parties qui composent le projet.
+
+
 
 https://github.com/seafile2017/project
 
@@ -95,7 +115,7 @@ Une fois c’est fait retourne à exécuter la dernière ligne de seaf-server.
 Démarrage de Seahub 
 =================
 
-Seahub est l’interface web de Seafile.
+Seahub est l’interface web de Seafile permettant de consulter les fichiers générés par Seafile directement via le web.
 
 Lance les commandes suivantes:
 
