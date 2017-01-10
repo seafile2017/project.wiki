@@ -22,7 +22,8 @@ Fonctionnement:
 
 Seafile vous permet de synchroniser n'importe quel dossier de votre ordinateur avec le serveur distant. Pour ce logiciel, un dossier synchronisé est appelé une bibliothèque. Le fonctionnement ensuite est très facile, à chaque fois que vous ajoutez, supprimez ou modifiez un fichier dans une bibliothèque, il sera automatiquement synchronisé avec le serveur. Ainsi, la dernière version de se document apparaît dans les ordinateurs de chacun de vos collaborateurs avec qui vous avez partagé la bibliothèque.
 
-![](http://wiki.kogite.fr/index.php/Fichier:Fonctionnement_seafile.png)
+
+![](http://wiki.kogite.fr/images/b/bd/Fonctionnement_seafile.png)
 
 Deux éditions de Seafile sont disponibles :
 
