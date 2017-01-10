@@ -1,7 +1,7 @@
 Introduction
 ==========
 
-Dans le cadre de notre M2 Miage EVRY 2017, nous avons été amené à travailler sur le projet Seafile afin d'ajouter quelques fonctionnalités qui ne sont pas disponible dans la version libre.
+Dans le cadre de notre M2 Miage EVRY 2017, nous avons été amener à travailler sur le projet Seafile afin d'ajouter quelques fonctionnalités qui ne sont pas disponible dans la version libre.
 
 La prise en main d'un projet tel que Seafile pour apporter des modifications est assez complexe à savoir que le projet est développé avec Python (Django) langage qu'on ne maîtrise pas...
 
