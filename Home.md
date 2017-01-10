@@ -127,8 +127,10 @@ Créer votre user et mot de passe.
 Par défaut un user existe déjà. (à remplacer )
 
     . setenv.sh
-    python manage.py migrate
-    python tools/seahub-admin.py # create admin account
+    python manage.py migrate    # Responsable de l'exécution ou de l'annulation des migrations
+    python tools/seahub-admin.py # creation de compte admin
+
+
 
 Lance seahub:
 ===============
