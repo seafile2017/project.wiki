@@ -1,4 +1,4 @@
-Les développements demandées.
+Les développements demandés.
 =============================
 
 Dans le cadre de ce projet, les fonctionnalités demandées sont:
